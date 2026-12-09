@@ -1,66 +1,57 @@
-@keyframes flashDisapear {
-    0% {opacity: 0;}
-    1% {opacity: 1; color: red;}
-    2% {opacity: 0;}
-    3% {opacity: 1; color: black;}
-    4% {opacity: 0;}
-    5% {opacity: 1; color: red;}
-    6% {opacity: 0;}
-    7% {opacity: 1; color: black;}
-    8% {opacity: 0;}
-    9% {opacity: 1; color: red;}
-    10% {opacity: 0;}
-    11% {opacity: 0;}
-    12% {opacity: 1; color: red;}
-    13% {opacity: 0;}
-    14% {opacity: 1; color: black;}
-    15% {opacity: 0;}
-    16% {opacity: 1; color: red;}
-    17% {opacity: 0;}
-    18% {opacity: 1; color: black;}
-    19% {opacity: 0;}
-    20% {opacity: 1; color: red;}
-    21% {opacity: 0;}
+@keyframes weightSlide
+{
+    from {font-weight: 850;}
+    to {font-weight: 300;};
+}
+@font-face
+{
+    font-family: Void;
+    src: url(FONTS/optimo/Void-Variable.ttf);
+}
+@font-face {
+    font-family: "Libre Barcode 39";
+    src: url(FONTS/LibreBarcode39.ttf);
 }
 body {
     background-color: black;
-    padding: 0;
-    margin: 0;
 }
-
-#computer-container {
-    border: 6px solid;
-    height: auto;
+img{
+    height: 80px;
 }
-#img-container {
+#img1{
+    position:relative;
+    bottom: 45px;
+    left: 17px;
+}
+#img2{
+    position:relative;
+    top: 45px;
+    right: 17px;
+}
+header {
+    margin-top: 100px;
     display: flex;
-    flex-direction: column;
     justify-content: center;
-    height: 97vh;
-    /* border: 5px dashed red; */
+    align-items: center;
+}
+h1 {
+    color: white;
+    font-family: Void;
+    animation: weightSlide 3s;
+    animation-timing-function: ease-out;
+    font-size: 7em;
+    font-weight: 100;
+    text-align: center;
+    width: fit-content;
+}
+#anchor-div {
+    text-align: center;
     a {
-        width: min-content;
-        margin: auto;
-        text-align: center;
-        /* border: 5px dashed red; */
-        img {
-            width: 235px;
-            margin: auto;
-            /* border: 5px dashed red; */
-        }
+        font-family: "Libre Barcode 39";
+        color: white;
+        font-size: 3.5em;
     }
-    h2 {
-        position: absolute;
-        top: 50%;
-        left: 50%;
-        transform: translate(-50%, -50%);
-        text-align: center ;
-        font-size: 170%;
-        overflow: auto;
-        /* border: 5px dashed red; */
-        width: 100%;
-        opacity: 0;
-        animation-name: flashDisapear;
-        animation-duration: 6s;
+    a:hover {
+        color:lavender;
     }
 }
