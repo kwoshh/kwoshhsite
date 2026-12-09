@@ -10,7 +10,7 @@
 }
 @font-face {
     font-family: "Libre Barcode 39";
-    src: url(FONTS/LibreBarcode39.ttf);
+    src: url(FONTS/LibreBarcode39.woff2);
 }
 body {
     background-color: black;
