@@ -55,3 +55,21 @@ h1 {
         color:lavender;
     }
 }
+#404 {
+    color: white;
+    display: block;
+    text-align: center;
+    margin: auto
+}
+h2 {
+    color: white;
+    font-family: Void;
+    font-weight: 500;
+    font-size: 3em;
+}
+h3 {
+    color: white;
+    font-family: Void;
+    font-weight: 500;
+    font-size: 2em;
+}
